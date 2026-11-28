@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-11-27T16:20:19.257Z",
+  "generatedAt": "2026-11-28T15:13:57.854Z",
   "teams": [
     {
       "slug": "cat-1a-fem",
@@ -9,7 +9,7 @@
       "idc": "4778",
       "icsUrl": "/api/ics/cat-1a-fem",
       "total": 24,
-      "next": 18
+      "next": 17
     },
     {
       "slug": "cat-2a-masc",
@@ -19,7 +19,7 @@
       "idc": "4779",
       "icsUrl": "/api/ics/cat-2a-masc",
       "total": 26,
-      "next": 18
+      "next": 17
     },
     {
       "slug": "cat-2a-fem",
@@ -129,7 +129,7 @@
       "idc": "4793",
       "icsUrl": "/api/ics/fem17-a",
       "total": 20,
-      "next": 13
+      "next": 12
     },
     {
       "slug": "fem17-b",
@@ -219,7 +219,7 @@
       "idc": "4815",
       "icsUrl": "/api/ics/prebenjami-b",
       "total": 12,
-      "next": 5
+      "next": 4
     },
     {
       "slug": "prebenjami-c",
@@ -2619,7 +2619,7 @@
       "category": "Sènior femení",
       "competition": "Mollet HC · 1a Catalana Femenina",
       "venue": "Pavelló Riera Seca, Mollet del Vallès",
-      "status": "scheduled",
+      "status": "played",
       "teams": [
         "cat-1a-fem"
       ]
@@ -2632,7 +2632,7 @@
       "category": "Sènior masculí",
       "competition": "Mollet HC · 2a Catalana Masculina",
       "venue": "",
-      "status": "scheduled",
+      "status": "played",
       "teams": [
         "cat-2a-masc"
       ]
@@ -2658,7 +2658,7 @@
       "category": "Prebenjamí",
       "competition": "Mollet HC B · Prebenjamí Bronze",
       "venue": "",
-      "status": "scheduled",
+      "status": "played",
       "teams": [
         "prebenjami-b"
       ]
