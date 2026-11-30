@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-11-29T15:15:57.533Z",
+  "generatedAt": "2026-11-30T18:40:43.944Z",
   "teams": [
     {
       "slug": "cat-1a-fem",
@@ -29,7 +29,7 @@
       "idc": "4780",
       "icsUrl": "/api/ics/cat-2a-fem",
       "total": 24,
-      "next": 17
+      "next": 16
     },
     {
       "slug": "cat-3a-masc",
@@ -59,7 +59,7 @@
       "idc": "4785",
       "icsUrl": "/api/ics/juvenil-b",
       "total": 14,
-      "next": 6
+      "next": 5
     },
     {
       "slug": "infantil-a",
@@ -109,7 +109,7 @@
       "idc": "4791",
       "icsUrl": "/api/ics/alevi-c",
       "total": 14,
-      "next": 5
+      "next": 4
     },
     {
       "slug": "fem19",
@@ -159,7 +159,7 @@
       "idc": "4802",
       "icsUrl": "/api/ics/fem15-b",
       "total": 24,
-      "next": 15
+      "next": 14
     },
     {
       "slug": "fem11",
@@ -2814,7 +2814,7 @@
       "category": "Fem 11",
       "competition": "Mollet HC · Fem 11",
       "venue": "Pavelló Riera Seca, Mollet del Vallès",
-      "status": "scheduled",
+      "status": "played",
       "teams": [
         "fem11"
       ]
@@ -2827,7 +2827,7 @@
       "category": "Aleví",
       "competition": "Mollet HC C · Aleví Bronze",
       "venue": "Pavelló Riera Seca, Mollet del Vallès",
-      "status": "scheduled",
+      "status": "played",
       "teams": [
         "alevi-c"
       ]
@@ -2840,7 +2840,7 @@
       "category": "Juvenil",
       "competition": "Mollet HC B · Juvenil Plata",
       "venue": "",
-      "status": "scheduled",
+      "status": "played",
       "teams": [
         "juvenil-b"
       ]
@@ -2853,7 +2853,7 @@
       "category": "Fem 15",
       "competition": "Mollet HC B · Fem 15",
       "venue": "Pavelló Riera Seca, Mollet del Vallès",
-      "status": "scheduled",
+      "status": "played",
       "teams": [
         "fem15-b"
       ]
@@ -2866,7 +2866,7 @@
       "category": "Sènior femení",
       "competition": "Mollet HC · 2a Catalana Femenina",
       "venue": "Pavelló Riera Seca, Mollet del Vallès",
-      "status": "scheduled",
+      "status": "played",
       "teams": [
         "cat-2a-fem"
       ]
@@ -3081,7 +3081,7 @@
     },
     {
       "id": "4791-CP_CALDES_B-MOLLET_HC_C",
-      "date": "2026-12-12T16:00:00",
+      "date": "2026-12-12T15:45:00",
       "home": "CP CALDES B",
       "away": "MOLLET HC C",
       "category": "Aleví",
