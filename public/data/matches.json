@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-03T06:33:37.022Z",
+  "generatedAt": "2026-12-04T14:30:12.754Z",
   "teams": [
     {
       "slug": "cat-1a-fem",
@@ -3132,19 +3132,6 @@
       ]
     },
     {
-      "id": "4793-GENERALI_HC_PALAU_B-MOLLET_HC_B",
-      "date": "2026-12-12T17:00:00",
-      "home": "GENERALI HC PALAU B",
-      "away": "MOLLET HC B",
-      "category": "Fem 17",
-      "competition": "Mollet HC B · Fem 17 Or",
-      "venue": "Pavelló Municipal d'Esports, Avinguda del Vedrà s/n, Palau-solità i Plegamans",
-      "status": "scheduled",
-      "teams": [
-        "fem17-b"
-      ]
-    },
-    {
       "id": "4814-CP_FOLGUEROLES_B-MOLLET_HC_A",
       "date": "2026-12-12T17:45:00",
       "home": "CP FOLGUEROLES B",
@@ -3587,16 +3574,16 @@
       ]
     },
     {
-      "id": "4781-MOLLET_HC-CLUB_PATI_BELL-LLOC_B",
-      "date": "2027-01-08T21:45:00",
-      "home": "MOLLET HC",
-      "away": "CLUB PATÍ BELL-LLOC B",
-      "category": "Sènior masculí",
-      "competition": "Mollet HC · 3a Catalana Masculina",
-      "venue": "Pavelló Riera Seca, Mollet del Vallès",
+      "id": "4793-GENERALI_HC_PALAU_B-MOLLET_HC_B",
+      "date": "2027-01-09T09:30:00",
+      "home": "GENERALI HC PALAU B",
+      "away": "MOLLET HC B",
+      "category": "Fem 17",
+      "competition": "Mollet HC B · Fem 17 Or",
+      "venue": "Pavelló Municipal d'Esports, Avinguda del Vedrà s/n, Palau-solità i Plegamans",
       "status": "scheduled",
       "teams": [
-        "cat-3a-masc"
+        "fem17-b"
       ]
     },
     {
@@ -3610,6 +3597,19 @@
       "status": "scheduled",
       "teams": [
         "prebenjami-b"
+      ]
+    },
+    {
+      "id": "4814-CLUB_HOQUEI_ARENYS_DE_MAR_A-MOLLET_HC_A",
+      "date": "2027-01-09T11:00:00",
+      "home": "CLUB HOQUEI ARENYS DE MAR A",
+      "away": "MOLLET HC A",
+      "category": "Prebenjamí",
+      "competition": "Mollet HC A · Prebenjamí Plata",
+      "venue": "",
+      "status": "scheduled",
+      "teams": [
+        "prebenjami-a"
       ]
     },
     {
@@ -3627,7 +3627,7 @@
     },
     {
       "id": "4811-MOLLET_HC_B-CE_ARENYS_DE_MUNT_C",
-      "date": "2027-01-09T11:15:00",
+      "date": "2027-01-09T11:30:00",
       "home": "MOLLET HC B",
       "away": "CE ARENYS DE MUNT C",
       "category": "Benjamí",
@@ -3640,7 +3640,7 @@
     },
     {
       "id": "4811-MOLLET_HC_C-CP_MONTESQUIU",
-      "date": "2027-01-09T11:15:00",
+      "date": "2027-01-09T13:00:00",
       "home": "MOLLET HC C",
       "away": "CP MONTESQUIU",
       "category": "Benjamí",
@@ -3652,16 +3652,16 @@
       ]
     },
     {
-      "id": "4789-MOLLET_HC_A-ROTOTANK_BIGUES_I_RIELLS",
+      "id": "4802-MOLLET_HC_B-IGUALADA_HC",
       "date": "2027-01-09T15:00:00",
-      "home": "MOLLET HC A",
-      "away": "ROTOTANK BIGUES I RIELLS",
-      "category": "Aleví",
-      "competition": "Mollet HC A · Aleví",
+      "home": "MOLLET HC B",
+      "away": "IGUALADA HC",
+      "category": "Fem 15",
+      "competition": "Mollet HC B · Fem 15",
       "venue": "Pavelló Riera Seca, Mollet del Vallès",
       "status": "scheduled",
       "teams": [
-        "alevi-a"
+        "fem15-b"
       ]
     },
     {
@@ -3678,42 +3678,42 @@
       ]
     },
     {
-      "id": "4787-MOLLET_HC_B-MARISTES_SANT_JOAN",
-      "date": "2027-01-09T16:30:00",
-      "home": "MOLLET HC B",
-      "away": "MARISTES SANT JOAN",
-      "category": "Infantil",
-      "competition": "Mollet HC B · Infantil Plata",
-      "venue": "Pavelló Riera Seca, Mollet del Vallès",
-      "status": "scheduled",
-      "teams": [
-        "infantil-b"
-      ]
-    },
-    {
-      "id": "4791-CE_ARENYS_DE_MUNT_D-MOLLET_HC_C",
-      "date": "2027-01-09T18:00:00",
-      "home": "CE ARENYS DE MUNT D",
-      "away": "MOLLET HC C",
+      "id": "4789-MOLLET_HC_A-ROTOTANK_BIGUES_I_RIELLS",
+      "date": "2027-01-09T16:15:00",
+      "home": "MOLLET HC A",
+      "away": "ROTOTANK BIGUES I RIELLS",
       "category": "Aleví",
-      "competition": "Mollet HC C · Aleví Bronze",
-      "venue": "",
-      "status": "scheduled",
-      "teams": [
-        "alevi-c"
-      ]
-    },
-    {
-      "id": "4779-MOLLET_HC-HOQUEI_CLUB_CASTELLAR",
-      "date": "2027-01-09T19:45:00",
-      "home": "MOLLET HC",
-      "away": "HOQUEI CLUB CASTELLAR",
-      "category": "Sènior masculí",
-      "competition": "Mollet HC · 2a Catalana Masculina",
+      "competition": "Mollet HC A · Aleví",
       "venue": "Pavelló Riera Seca, Mollet del Vallès",
       "status": "scheduled",
       "teams": [
-        "cat-2a-masc"
+        "alevi-a"
+      ]
+    },
+    {
+      "id": "4802-MOLLET_HC_A-IGUALADA_FEMENI_HCP_A",
+      "date": "2027-01-09T17:30:00",
+      "home": "MOLLET HC A",
+      "away": "IGUALADA FEMENÍ HCP A",
+      "category": "Fem 15",
+      "competition": "Mollet HC A · Fem 15 Or",
+      "venue": "Pavelló Riera Seca, Mollet del Vallès",
+      "status": "scheduled",
+      "teams": [
+        "fem15-a"
+      ]
+    },
+    {
+      "id": "4781-MOLLET_HC-CLUB_PATI_BELL-LLOC_B",
+      "date": "2027-01-09T18:45:00",
+      "home": "MOLLET HC",
+      "away": "CLUB PATÍ BELL-LLOC B",
+      "category": "Sènior masculí",
+      "competition": "Mollet HC · 3a Catalana Masculina",
+      "venue": "Pavelló Riera Seca, Mollet del Vallès",
+      "status": "scheduled",
+      "teams": [
+        "cat-3a-masc"
       ]
     },
     {
@@ -3730,16 +3730,16 @@
       ]
     },
     {
-      "id": "4814-CLUB_HOQUEI_ARENYS_DE_MAR_A-MOLLET_HC_A",
-      "date": "2027-01-10T09:45:00",
-      "home": "CLUB HOQUEI ARENYS DE MAR A",
-      "away": "MOLLET HC A",
-      "category": "Prebenjamí",
-      "competition": "Mollet HC A · Prebenjamí Plata",
-      "venue": "",
+      "id": "4779-MOLLET_HC-HOQUEI_CLUB_CASTELLAR",
+      "date": "2027-01-09T20:00:00",
+      "home": "MOLLET HC",
+      "away": "HOQUEI CLUB CASTELLAR",
+      "category": "Sènior masculí",
+      "competition": "Mollet HC · 2a Catalana Masculina",
+      "venue": "Pavelló Riera Seca, Mollet del Vallès",
       "status": "scheduled",
       "teams": [
-        "prebenjami-a"
+        "cat-2a-masc"
       ]
     },
     {
@@ -3769,45 +3769,6 @@
       ]
     },
     {
-      "id": "4785-ROTOTANK_BIGUES_I_RIELLS-MOLLET_HC_B",
-      "date": "2027-01-10T11:00:00",
-      "home": "ROTOTANK BIGUES I RIELLS",
-      "away": "MOLLET HC B",
-      "category": "Juvenil",
-      "competition": "Mollet HC B · Juvenil Plata",
-      "venue": "Pavelló Municipal Les Cremades, Camí del Veïnat 5, Bigues i Riells",
-      "status": "scheduled",
-      "teams": [
-        "juvenil-b"
-      ]
-    },
-    {
-      "id": "4802-MOLLET_HC_B-IGUALADA_HC",
-      "date": "2027-01-10T11:00:00",
-      "home": "MOLLET HC B",
-      "away": "IGUALADA HC",
-      "category": "Fem 15",
-      "competition": "Mollet HC B · Fem 15",
-      "venue": "Pavelló Riera Seca, Mollet del Vallès",
-      "status": "scheduled",
-      "teams": [
-        "fem15-b"
-      ]
-    },
-    {
-      "id": "4806-MOLLET_HC-UEH_BARBERA",
-      "date": "2027-01-10T11:00:00",
-      "home": "MOLLET HC",
-      "away": "UEH BARBERÀ",
-      "category": "Fem 11",
-      "competition": "Mollet HC · Fem 11",
-      "venue": "Pavelló Riera Seca, Mollet del Vallès",
-      "status": "scheduled",
-      "teams": [
-        "fem11"
-      ]
-    },
-    {
       "id": "4786-HOQUEI_CLARET_A-MOLLET_HC_A",
       "date": "2027-01-10T11:15:00",
       "home": "HOQUEI CLARET A",
@@ -3834,16 +3795,29 @@
       ]
     },
     {
-      "id": "4793-MOLLET_HC_A-MARTINELIA_MANLLEU",
-      "date": "2027-01-10T16:00:00",
-      "home": "MOLLET HC A",
-      "away": "MARTINELIA MANLLEU",
-      "category": "Fem 17",
-      "competition": "Mollet HC A · Fem 17 Or",
+      "id": "4787-MOLLET_HC_B-MARISTES_SANT_JOAN",
+      "date": "2027-01-10T15:00:00",
+      "home": "MOLLET HC B",
+      "away": "MARISTES SANT JOAN",
+      "category": "Infantil",
+      "competition": "Mollet HC B · Infantil Plata",
       "venue": "Pavelló Riera Seca, Mollet del Vallès",
       "status": "scheduled",
       "teams": [
-        "fem17-a"
+        "infantil-b"
+      ]
+    },
+    {
+      "id": "4791-CE_ARENYS_DE_MUNT_D-MOLLET_HC_C",
+      "date": "2027-01-10T15:00:00",
+      "home": "CE ARENYS DE MUNT D",
+      "away": "MOLLET HC C",
+      "category": "Aleví",
+      "competition": "Mollet HC C · Aleví Bronze",
+      "venue": "",
+      "status": "scheduled",
+      "teams": [
+        "alevi-c"
       ]
     },
     {
@@ -3860,16 +3834,42 @@
       ]
     },
     {
-      "id": "4802-MOLLET_HC_A-IGUALADA_FEMENI_HCP_A",
-      "date": "2027-01-10T16:00:00",
-      "home": "MOLLET HC A",
-      "away": "IGUALADA FEMENÍ HCP A",
-      "category": "Fem 15",
-      "competition": "Mollet HC A · Fem 15 Or",
+      "id": "4785-ROTOTANK_BIGUES_I_RIELLS-MOLLET_HC_B",
+      "date": "2027-01-10T16:15:00",
+      "home": "ROTOTANK BIGUES I RIELLS",
+      "away": "MOLLET HC B",
+      "category": "Juvenil",
+      "competition": "Mollet HC B · Juvenil Plata",
+      "venue": "Pavelló Municipal Les Cremades, Camí del Veïnat 5, Bigues i Riells",
+      "status": "scheduled",
+      "teams": [
+        "juvenil-b"
+      ]
+    },
+    {
+      "id": "4806-MOLLET_HC-UEH_BARBERA",
+      "date": "2027-01-10T17:15:00",
+      "home": "MOLLET HC",
+      "away": "UEH BARBERÀ",
+      "category": "Fem 11",
+      "competition": "Mollet HC · Fem 11",
       "venue": "Pavelló Riera Seca, Mollet del Vallès",
       "status": "scheduled",
       "teams": [
-        "fem15-a"
+        "fem11"
+      ]
+    },
+    {
+      "id": "4793-MOLLET_HC_A-MARTINELIA_MANLLEU",
+      "date": "2027-01-10T18:30:00",
+      "home": "MOLLET HC A",
+      "away": "MARTINELIA MANLLEU",
+      "category": "Fem 17",
+      "competition": "Mollet HC A · Fem 17 Or",
+      "venue": "Pavelló Riera Seca, Mollet del Vallès",
+      "status": "scheduled",
+      "teams": [
+        "fem17-a"
       ]
     },
     {
