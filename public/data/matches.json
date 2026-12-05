@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-04T14:30:12.754Z",
+  "generatedAt": "2026-12-05T15:20:37.068Z",
   "teams": [
     {
       "slug": "cat-1a-fem",
@@ -49,7 +49,7 @@
       "idc": "4784",
       "icsUrl": "/api/ics/juvenil-a",
       "total": 12,
-      "next": 4
+      "next": 3
     },
     {
       "slug": "juvenil-b",
@@ -59,7 +59,7 @@
       "idc": "4785",
       "icsUrl": "/api/ics/juvenil-b",
       "total": 14,
-      "next": 5
+      "next": 4
     },
     {
       "slug": "infantil-a",
@@ -109,7 +109,7 @@
       "idc": "4791",
       "icsUrl": "/api/ics/alevi-c",
       "total": 14,
-      "next": 4
+      "next": 3
     },
     {
       "slug": "fem19",
@@ -149,7 +149,7 @@
       "idc": "4802",
       "icsUrl": "/api/ics/fem15-a",
       "total": 24,
-      "next": 15
+      "next": 14
     },
     {
       "slug": "fem15-b",
@@ -159,7 +159,7 @@
       "idc": "4802",
       "icsUrl": "/api/ics/fem15-b",
       "total": 24,
-      "next": 14
+      "next": 13
     },
     {
       "slug": "fem11",
@@ -239,7 +239,7 @@
       "idc": "5046",
       "icsUrl": "/api/ics/veterans",
       "total": 24,
-      "next": 20
+      "next": 19
     }
   ],
   "matches": [
@@ -2879,7 +2879,7 @@
       "category": "Veterans",
       "competition": "Mollet HC · Màster 50",
       "venue": "PAVELLO MOLLET",
-      "status": "scheduled",
+      "status": "played",
       "teams": [
         "veterans"
       ]
@@ -2892,7 +2892,7 @@
       "category": "Aleví",
       "competition": "Mollet HC C · Aleví Bronze",
       "venue": "Pavelló Riera Seca, Mollet del Vallès",
-      "status": "scheduled",
+      "status": "played",
       "teams": [
         "alevi-c"
       ]
@@ -2905,7 +2905,7 @@
       "category": "Fem 15",
       "competition": "Mollet HC B · Fem 15",
       "venue": "Pavelló Municipal d'Esports, Carrer de la Diputació s/n, Alpicat",
-      "status": "scheduled",
+      "status": "played",
       "teams": [
         "fem15-b"
       ]
@@ -2918,7 +2918,7 @@
       "category": "Juvenil",
       "competition": "Mollet HC B · Juvenil Plata",
       "venue": "Pavelló Riera Seca, Mollet del Vallès",
-      "status": "scheduled",
+      "status": "played",
       "teams": [
         "juvenil-b"
       ]
@@ -2931,7 +2931,7 @@
       "category": "Fem 15",
       "competition": "Mollet HC A · Fem 15 Or",
       "venue": "Pavelló Municipal de Salt, Carrer de la Sèquia 2, Salt",
-      "status": "scheduled",
+      "status": "played",
       "teams": [
         "fem15-a"
       ]
@@ -2944,7 +2944,7 @@
       "category": "Juvenil",
       "competition": "Mollet HC A · Juvenil Or",
       "venue": "Pavelló Riera Seca, Mollet del Vallès",
-      "status": "scheduled",
+      "status": "played",
       "teams": [
         "juvenil-a"
       ]
