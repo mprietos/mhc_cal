@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-07T18:45:08.005Z",
+  "generatedAt": "2026-12-08T17:50:34.240Z",
   "teams": [
     {
       "slug": "cat-1a-fem",
@@ -3782,8 +3782,21 @@
       ]
     },
     {
+      "id": "4785-ROTOTANK_BIGUES_I_RIELLS-MOLLET_HC_B",
+      "date": "2027-01-10T11:30:00",
+      "home": "ROTOTANK BIGUES I RIELLS",
+      "away": "MOLLET HC B",
+      "category": "Juvenil",
+      "competition": "Mollet HC B · Juvenil Plata",
+      "venue": "Pavelló Municipal Les Cremades, Camí del Veïnat 5, Bigues i Riells",
+      "status": "scheduled",
+      "teams": [
+        "juvenil-b"
+      ]
+    },
+    {
       "id": "4784-CLUB_PATI_CALAFELL_A-MOLLET_HC_A",
-      "date": "2027-01-10T13:00:00",
+      "date": "2027-01-10T15:00:00",
       "home": "CLUB PATI CALAFELL A",
       "away": "MOLLET HC A",
       "category": "Juvenil",
@@ -3831,19 +3844,6 @@
       "status": "scheduled",
       "teams": [
         "fem17-b"
-      ]
-    },
-    {
-      "id": "4785-ROTOTANK_BIGUES_I_RIELLS-MOLLET_HC_B",
-      "date": "2027-01-10T16:15:00",
-      "home": "ROTOTANK BIGUES I RIELLS",
-      "away": "MOLLET HC B",
-      "category": "Juvenil",
-      "competition": "Mollet HC B · Juvenil Plata",
-      "venue": "Pavelló Municipal Les Cremades, Camí del Veïnat 5, Bigues i Riells",
-      "status": "scheduled",
-      "teams": [
-        "juvenil-b"
       ]
     },
     {
