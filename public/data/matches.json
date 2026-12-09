@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-08T17:50:34.240Z",
+  "generatedAt": "2026-12-09T20:11:31.840Z",
   "teams": [
     {
       "slug": "cat-1a-fem",
@@ -2989,19 +2989,6 @@
       ]
     },
     {
-      "id": "5046-CLUB_HOQUEI_LES_FRANQUESES-MOLLET_HC",
-      "date": "2026-12-09T21:45:00",
-      "home": "CLUB HOQUEI LES FRANQUESES",
-      "away": "MOLLET HC",
-      "category": "Veterans",
-      "competition": "Mollet HC · Màster 50",
-      "venue": "LES FRANQUESES",
-      "status": "scheduled",
-      "teams": [
-        "veterans"
-      ]
-    },
-    {
       "id": "4780-OXFORD_HC_SALT-MOLLET_HC",
       "date": "2026-12-11T21:15:00",
       "home": "OXFORD HC SALT",
@@ -3029,7 +3016,7 @@
     },
     {
       "id": "4815-MOLLET_HC_B-CH_CALDES_RECAM_LASER_B",
-      "date": "2026-12-12T10:00:00",
+      "date": "2026-12-12T11:15:00",
       "home": "MOLLET HC B",
       "away": "CH CALDES RECAM LÀSER B",
       "category": "Prebenjamí",
@@ -3038,19 +3025,6 @@
       "status": "scheduled",
       "teams": [
         "prebenjami-b"
-      ]
-    },
-    {
-      "id": "4811-MOLLET_HC_B-CH_LES_FRANQUESES",
-      "date": "2026-12-12T11:15:00",
-      "home": "MOLLET HC B",
-      "away": "CH LES FRANQUESES",
-      "category": "Benjamí",
-      "competition": "Mollet HC B · Benjamí Plata",
-      "venue": "Pavelló Riera Seca, Mollet del Vallès",
-      "status": "scheduled",
-      "teams": [
-        "benjami-b"
       ]
     },
     {
@@ -3067,8 +3041,21 @@
       ]
     },
     {
-      "id": "4787-MOLLET_HC_B-HCSENTMENAT_B",
+      "id": "4811-MOLLET_HC_B-CH_LES_FRANQUESES",
       "date": "2026-12-12T12:30:00",
+      "home": "MOLLET HC B",
+      "away": "CH LES FRANQUESES",
+      "category": "Benjamí",
+      "competition": "Mollet HC B · Benjamí Plata",
+      "venue": "Pavelló Riera Seca, Mollet del Vallès",
+      "status": "scheduled",
+      "teams": [
+        "benjami-b"
+      ]
+    },
+    {
+      "id": "4787-MOLLET_HC_B-HCSENTMENAT_B",
+      "date": "2026-12-12T13:45:00",
       "home": "MOLLET HC B",
       "away": "HCSENTMENAT B",
       "category": "Infantil",
@@ -3210,16 +3197,16 @@
       ]
     },
     {
-      "id": "4802-MOLLET_HC_A-CLUB_PATI_VILA-SANA_A",
+      "id": "4802-MOLLET_HC_B-INNOAESTHETICS_HC_SANT_JUST",
       "date": "2026-12-13T15:00:00",
-      "home": "MOLLET HC A",
-      "away": "CLUB PATÍ VILA-SANA A",
+      "home": "MOLLET HC B",
+      "away": "INNOAESTHETICS HC SANT JUST",
       "category": "Fem 15",
-      "competition": "Mollet HC A · Fem 15 Or",
+      "competition": "Mollet HC B · Fem 15",
       "venue": "Pavelló Riera Seca, Mollet del Vallès",
       "status": "scheduled",
       "teams": [
-        "fem15-a"
+        "fem15-b"
       ]
     },
     {
@@ -3236,16 +3223,16 @@
       ]
     },
     {
-      "id": "4802-MOLLET_HC_B-INNOAESTHETICS_HC_SANT_JUST",
+      "id": "4802-MOLLET_HC_A-CLUB_PATI_VILA-SANA_A",
       "date": "2026-12-13T16:15:00",
-      "home": "MOLLET HC B",
-      "away": "INNOAESTHETICS HC SANT JUST",
+      "home": "MOLLET HC A",
+      "away": "CLUB PATÍ VILA-SANA A",
       "category": "Fem 15",
-      "competition": "Mollet HC B · Fem 15",
+      "competition": "Mollet HC A · Fem 15 Or",
       "venue": "Pavelló Riera Seca, Mollet del Vallès",
       "status": "scheduled",
       "teams": [
-        "fem15-b"
+        "fem15-a"
       ]
     },
     {
@@ -3678,21 +3665,8 @@
       ]
     },
     {
-      "id": "4789-MOLLET_HC_A-ROTOTANK_BIGUES_I_RIELLS",
-      "date": "2027-01-09T16:15:00",
-      "home": "MOLLET HC A",
-      "away": "ROTOTANK BIGUES I RIELLS",
-      "category": "Aleví",
-      "competition": "Mollet HC A · Aleví",
-      "venue": "Pavelló Riera Seca, Mollet del Vallès",
-      "status": "scheduled",
-      "teams": [
-        "alevi-a"
-      ]
-    },
-    {
       "id": "4802-MOLLET_HC_A-IGUALADA_FEMENI_HCP_A",
-      "date": "2027-01-09T17:30:00",
+      "date": "2027-01-09T16:15:00",
       "home": "MOLLET HC A",
       "away": "IGUALADA FEMENÍ HCP A",
       "category": "Fem 15",
@@ -3701,6 +3675,19 @@
       "status": "scheduled",
       "teams": [
         "fem15-a"
+      ]
+    },
+    {
+      "id": "4789-MOLLET_HC_A-ROTOTANK_BIGUES_I_RIELLS",
+      "date": "2027-01-09T17:30:00",
+      "home": "MOLLET HC A",
+      "away": "ROTOTANK BIGUES I RIELLS",
+      "category": "Aleví",
+      "competition": "Mollet HC A · Aleví",
+      "venue": "Pavelló Riera Seca, Mollet del Vallès",
+      "status": "scheduled",
+      "teams": [
+        "alevi-a"
       ]
     },
     {
@@ -4299,6 +4286,19 @@
       "status": "scheduled",
       "teams": [
         "cat-2a-fem"
+      ]
+    },
+    {
+      "id": "5046-CLUB_HOQUEI_LES_FRANQUESES-MOLLET_HC",
+      "date": "2027-01-27T21:45:00",
+      "home": "CLUB HOQUEI LES FRANQUESES",
+      "away": "MOLLET HC",
+      "category": "Veterans",
+      "competition": "Mollet HC · Màster 50",
+      "venue": "LES FRANQUESES",
+      "status": "scheduled",
+      "teams": [
+        "veterans"
       ]
     },
     {
