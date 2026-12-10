@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-09T20:11:31.840Z",
+  "generatedAt": "2026-12-10T22:08:31.922Z",
   "teams": [
     {
       "slug": "cat-1a-fem",
@@ -3561,6 +3561,19 @@
       ]
     },
     {
+      "id": "4793-MOLLET_HC_A-MARTINELIA_MANLLEU",
+      "date": "2027-01-08T21:30:00",
+      "home": "MOLLET HC A",
+      "away": "MARTINELIA MANLLEU",
+      "category": "Fem 17",
+      "competition": "Mollet HC A · Fem 17 Or",
+      "venue": "Pavelló Riera Seca, Mollet del Vallès",
+      "status": "scheduled",
+      "teams": [
+        "fem17-a"
+      ]
+    },
+    {
       "id": "4793-GENERALI_HC_PALAU_B-MOLLET_HC_B",
       "date": "2027-01-09T09:30:00",
       "home": "GENERALI HC PALAU B",
@@ -3795,19 +3808,6 @@
       ]
     },
     {
-      "id": "4787-MOLLET_HC_B-MARISTES_SANT_JOAN",
-      "date": "2027-01-10T15:00:00",
-      "home": "MOLLET HC B",
-      "away": "MARISTES SANT JOAN",
-      "category": "Infantil",
-      "competition": "Mollet HC B · Infantil Plata",
-      "venue": "Pavelló Riera Seca, Mollet del Vallès",
-      "status": "scheduled",
-      "teams": [
-        "infantil-b"
-      ]
-    },
-    {
       "id": "4791-CE_ARENYS_DE_MUNT_D-MOLLET_HC_C",
       "date": "2027-01-10T15:00:00",
       "home": "CE ARENYS DE MUNT D",
@@ -3821,21 +3821,8 @@
       ]
     },
     {
-      "id": "4793-MOLLET_HC_B-FENIE_ENERGIA_CERDANYOLA_CCH_B",
-      "date": "2027-01-10T16:00:00",
-      "home": "MOLLET HC B",
-      "away": "FENIE ENERGIA CERDANYOLA CCH B",
-      "category": "Fem 17",
-      "competition": "Mollet HC B · Fem 17 Or",
-      "venue": "Pavelló Riera Seca, Mollet del Vallès",
-      "status": "scheduled",
-      "teams": [
-        "fem17-b"
-      ]
-    },
-    {
       "id": "4806-MOLLET_HC-UEH_BARBERA",
-      "date": "2027-01-10T17:15:00",
+      "date": "2027-01-10T16:00:00",
       "home": "MOLLET HC",
       "away": "UEH BARBERÀ",
       "category": "Fem 11",
@@ -3847,16 +3834,29 @@
       ]
     },
     {
-      "id": "4793-MOLLET_HC_A-MARTINELIA_MANLLEU",
-      "date": "2027-01-10T18:30:00",
-      "home": "MOLLET HC A",
-      "away": "MARTINELIA MANLLEU",
+      "id": "4793-MOLLET_HC_B-FENIE_ENERGIA_CERDANYOLA_CCH_B",
+      "date": "2027-01-10T17:15:00",
+      "home": "MOLLET HC B",
+      "away": "FENIE ENERGIA CERDANYOLA CCH B",
       "category": "Fem 17",
-      "competition": "Mollet HC A · Fem 17 Or",
+      "competition": "Mollet HC B · Fem 17 Or",
       "venue": "Pavelló Riera Seca, Mollet del Vallès",
       "status": "scheduled",
       "teams": [
-        "fem17-a"
+        "fem17-b"
+      ]
+    },
+    {
+      "id": "4787-MOLLET_HC_B-MARISTES_SANT_JOAN",
+      "date": "2027-01-10T18:30:00",
+      "home": "MOLLET HC B",
+      "away": "MARISTES SANT JOAN",
+      "category": "Infantil",
+      "competition": "Mollet HC B · Infantil Plata",
+      "venue": "Pavelló Riera Seca, Mollet del Vallès",
+      "status": "scheduled",
+      "teams": [
+        "infantil-b"
       ]
     },
     {
@@ -3870,19 +3870,6 @@
       "status": "scheduled",
       "teams": [
         "veterans"
-      ]
-    },
-    {
-      "id": "4793-ROTOTANK_BIGUES_I_RIELLS-MOLLET_HC_B",
-      "date": "2027-01-16T10:00:00",
-      "home": "ROTOTANK BIGUES I RIELLS",
-      "away": "MOLLET HC B",
-      "category": "Fem 17",
-      "competition": "Mollet HC B · Fem 17 Or",
-      "venue": "Pavelló Municipal Les Cremades, Camí del Veïnat 5, Bigues i Riells",
-      "status": "scheduled",
-      "teams": [
-        "fem17-b"
       ]
     },
     {
@@ -4078,6 +4065,19 @@
       "status": "scheduled",
       "teams": [
         "fem17-a"
+      ]
+    },
+    {
+      "id": "4793-ROTOTANK_BIGUES_I_RIELLS-MOLLET_HC_B",
+      "date": "2027-01-17T16:30:00",
+      "home": "ROTOTANK BIGUES I RIELLS",
+      "away": "MOLLET HC B",
+      "category": "Fem 17",
+      "competition": "Mollet HC B · Fem 17 Or",
+      "venue": "Pavelló Municipal Les Cremades, Camí del Veïnat 5, Bigues i Riells",
+      "status": "scheduled",
+      "teams": [
+        "fem17-b"
       ]
     },
     {
