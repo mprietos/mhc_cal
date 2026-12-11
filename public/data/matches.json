@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-10T22:08:31.922Z",
+  "generatedAt": "2026-12-11T23:00:04.196Z",
   "teams": [
     {
       "slug": "cat-1a-fem",
@@ -29,7 +29,7 @@
       "idc": "4780",
       "icsUrl": "/api/ics/cat-2a-fem",
       "total": 24,
-      "next": 16
+      "next": 15
     },
     {
       "slug": "cat-3a-masc",
@@ -39,7 +39,7 @@
       "idc": "4781",
       "icsUrl": "/api/ics/cat-3a-masc",
       "total": 24,
-      "next": 16
+      "next": 15
     },
     {
       "slug": "juvenil-a",
@@ -2996,7 +2996,7 @@
       "category": "Sènior femení",
       "competition": "Mollet HC · 2a Catalana Femenina",
       "venue": "Pavelló Municipal de Salt, Carrer de la Sèquia 2, Salt",
-      "status": "scheduled",
+      "status": "played",
       "teams": [
         "cat-2a-fem"
       ]
@@ -3009,7 +3009,7 @@
       "category": "Sènior masculí",
       "competition": "Mollet HC · 3a Catalana Masculina",
       "venue": "Pavelló Riera Seca, Mollet del Vallès",
-      "status": "scheduled",
+      "status": "played",
       "teams": [
         "cat-3a-masc"
       ]
