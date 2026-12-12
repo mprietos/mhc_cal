@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-11T23:00:04.196Z",
+  "generatedAt": "2026-12-12T21:45:47.673Z",
   "teams": [
     {
       "slug": "cat-1a-fem",
@@ -19,7 +19,7 @@
       "idc": "4779",
       "icsUrl": "/api/ics/cat-2a-masc",
       "total": 26,
-      "next": 17
+      "next": 16
     },
     {
       "slug": "cat-2a-fem",
@@ -59,7 +59,7 @@
       "idc": "4785",
       "icsUrl": "/api/ics/juvenil-b",
       "total": 14,
-      "next": 4
+      "next": 3
     },
     {
       "slug": "infantil-a",
@@ -69,7 +69,7 @@
       "idc": "4786",
       "icsUrl": "/api/ics/infantil-a",
       "total": 12,
-      "next": 2
+      "next": 1
     },
     {
       "slug": "infantil-b",
@@ -79,7 +79,7 @@
       "idc": "4787",
       "icsUrl": "/api/ics/infantil-b",
       "total": 12,
-      "next": 3
+      "next": 2
     },
     {
       "slug": "alevi-a",
@@ -89,7 +89,7 @@
       "idc": "4789",
       "icsUrl": "/api/ics/alevi-a",
       "total": 14,
-      "next": 3
+      "next": 2
     },
     {
       "slug": "alevi-b",
@@ -99,7 +99,7 @@
       "idc": "4790",
       "icsUrl": "/api/ics/alevi-b",
       "total": 13,
-      "next": 3
+      "next": 2
     },
     {
       "slug": "alevi-c",
@@ -109,7 +109,7 @@
       "idc": "4791",
       "icsUrl": "/api/ics/alevi-c",
       "total": 14,
-      "next": 3
+      "next": 2
     },
     {
       "slug": "fem19",
@@ -179,7 +179,7 @@
       "idc": "4811",
       "icsUrl": "/api/ics/benjami-a",
       "total": 13,
-      "next": 5
+      "next": 4
     },
     {
       "slug": "benjami-b",
@@ -189,7 +189,7 @@
       "idc": "4811",
       "icsUrl": "/api/ics/benjami-b",
       "total": 12,
-      "next": 4
+      "next": 3
     },
     {
       "slug": "benjami-c",
@@ -209,7 +209,7 @@
       "idc": "4814",
       "icsUrl": "/api/ics/prebenjami-a",
       "total": 13,
-      "next": 5
+      "next": 4
     },
     {
       "slug": "prebenjami-b",
@@ -219,7 +219,7 @@
       "idc": "4815",
       "icsUrl": "/api/ics/prebenjami-b",
       "total": 12,
-      "next": 4
+      "next": 3
     },
     {
       "slug": "prebenjami-c",
@@ -3022,7 +3022,7 @@
       "category": "Prebenjamí",
       "competition": "Mollet HC B · Prebenjamí Bronze",
       "venue": "Pavelló Riera Seca, Mollet del Vallès",
-      "status": "scheduled",
+      "status": "played",
       "teams": [
         "prebenjami-b"
       ]
@@ -3035,7 +3035,7 @@
       "category": "Juvenil",
       "competition": "Mollet HC B · Juvenil Plata",
       "venue": "",
-      "status": "scheduled",
+      "status": "played",
       "teams": [
         "juvenil-b"
       ]
@@ -3048,7 +3048,7 @@
       "category": "Benjamí",
       "competition": "Mollet HC B · Benjamí Plata",
       "venue": "Pavelló Riera Seca, Mollet del Vallès",
-      "status": "scheduled",
+      "status": "played",
       "teams": [
         "benjami-b"
       ]
@@ -3061,7 +3061,7 @@
       "category": "Infantil",
       "competition": "Mollet HC B · Infantil Plata",
       "venue": "Pavelló Riera Seca, Mollet del Vallès",
-      "status": "scheduled",
+      "status": "played",
       "teams": [
         "infantil-b"
       ]
@@ -3074,7 +3074,7 @@
       "category": "Benjamí",
       "competition": "Mollet HC A · Benjamí Plata",
       "venue": "",
-      "status": "scheduled",
+      "status": "played",
       "teams": [
         "benjami-a"
       ]
@@ -3087,7 +3087,7 @@
       "category": "Aleví",
       "competition": "Mollet HC C · Aleví Bronze",
       "venue": "",
-      "status": "scheduled",
+      "status": "played",
       "teams": [
         "alevi-c"
       ]
@@ -3100,7 +3100,7 @@
       "category": "Aleví",
       "competition": "Mollet HC B · Aleví Plata",
       "venue": "",
-      "status": "scheduled",
+      "status": "played",
       "teams": [
         "alevi-b"
       ]
@@ -3113,7 +3113,7 @@
       "category": "Aleví",
       "competition": "Mollet HC A · Aleví",
       "venue": "Pavelló Riera Seca, Mollet del Vallès",
-      "status": "scheduled",
+      "status": "played",
       "teams": [
         "alevi-a"
       ]
@@ -3126,7 +3126,7 @@
       "category": "Prebenjamí",
       "competition": "Mollet HC A · Prebenjamí Plata",
       "venue": "",
-      "status": "scheduled",
+      "status": "played",
       "teams": [
         "prebenjami-a"
       ]
@@ -3139,7 +3139,7 @@
       "category": "Infantil",
       "competition": "Mollet HC A · Infantil Or",
       "venue": "Pavelló Riera Seca, Mollet del Vallès",
-      "status": "scheduled",
+      "status": "played",
       "teams": [
         "infantil-a"
       ]
@@ -3152,7 +3152,7 @@
       "category": "Sènior masculí",
       "competition": "Mollet HC · 2a Catalana Masculina",
       "venue": "Pavelló Riera Seca, Mollet del Vallès",
-      "status": "scheduled",
+      "status": "played",
       "teams": [
         "cat-2a-masc"
       ]
@@ -3509,6 +3509,19 @@
       ]
     },
     {
+      "id": "4793-MOLLET_HC_B-CH_MATARO",
+      "date": "2026-12-20T15:15:00",
+      "home": "MOLLET HC B",
+      "away": "CH MATARÓ",
+      "category": "Fem 17",
+      "competition": "Mollet HC B · Fem 17 Or",
+      "venue": "Pavelló Riera Seca, Mollet del Vallès",
+      "status": "scheduled",
+      "teams": [
+        "fem17-b"
+      ]
+    },
+    {
       "id": "4789-HOQUEI_CASAL_ESPLUGA_A-MOLLET_HC_A",
       "date": "2026-12-20T16:30:00",
       "home": "HOQUEI CASAL ESPLUGA A",
@@ -3519,19 +3532,6 @@
       "status": "scheduled",
       "teams": [
         "alevi-a"
-      ]
-    },
-    {
-      "id": "4793-MOLLET_HC_B-CH_MATARO",
-      "date": "2026-12-20T16:45:00",
-      "home": "MOLLET HC B",
-      "away": "CH MATARÓ",
-      "category": "Fem 17",
-      "competition": "Mollet HC B · Fem 17 Or",
-      "venue": "Pavelló Riera Seca, Mollet del Vallès",
-      "status": "scheduled",
-      "teams": [
-        "fem17-b"
       ]
     },
     {
